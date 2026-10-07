@@ -1,5 +1,29 @@
+# Virtual environment
 venv/
+.venv/
+env/
+
+# Python
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
+
+# Secrets
 .env
 *.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large data (keep small sample datasets only)
+*.zip
+*.h5
+*.pt
+*.pth
+data/raw/
+
+# Note: .joblib models are small in Week 1, so we DO track them.
+# For big models later, add *.joblib here or use Git LFS.
