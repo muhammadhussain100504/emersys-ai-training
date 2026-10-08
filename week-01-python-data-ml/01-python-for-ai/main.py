@@ -610,11 +610,11 @@ return function ko poori tarah khatam kar deta hai, jab ke yield function ki exe
 
 # Range func from generators
 
-def my_range(start, end): 
-      current = start
-      while current < end:
-        yield current
-        current += 1
+# def my_range(start, end): 
+#       current = start
+#       while current < end:
+#         yield current
+#         current += 1
 
-for num in my_range(1,10):
-    print(num)
+# for num in my_range(1,10):
+#     print(num)

@@ -381,89 +381,91 @@ The balance should not be directly accessible from outside the class.
 # dept.add_teacher(teacher1)
 # dept.display_department()
 
-class University:
-    def __init__(self, uni_name):
-        self.uni_name = uni_name
-        self.departments = []
+""" Practise Problems"""
 
-    def add_department(self, department):
-        self.departments.append(department)
+# class University:
+#     def __init__(self, uni_name):
+#         self.uni_name = uni_name
+#         self.departments = []
 
-    def display_university(self):
-        print(self.uni_name)
-        for dept in self.departments:
-            dept.display_department()
+#     def add_department(self, department):
+#         self.departments.append(department)
+
+#     def display_university(self):
+#         print(self.uni_name)
+#         for dept in self.departments:
+#             dept.display_department()
 
 
 
-class Student:
-    def __init__(self, name, student_id, marks):
-        self.name = name
-        self.student_id = student_id
-        self.__marks = marks
+# class Student:
+#     def __init__(self, name, student_id, marks):
+#         self.name = name
+#         self.student_id = student_id
+#         self.__marks = marks
 
-    def get_marks(self):
-        return self.__marks
+#     def get_marks(self):
+#         return self.__marks
 
-    def update_marks(self, marks):
-        self.__marks = marks    
+#     def update_marks(self, marks):
+#         self.__marks = marks    
 
-    def display_info(self):
-        return "{} ({}) {}".format(self.student_id, self.name, self.get_marks())
+#     def display_info(self):
+#         return "{} ({}) {}".format(self.student_id, self.name, self.get_marks())
 
-class Teacher:
+# class Teacher:
 
-    teacher_count = 1
+#     teacher_count = 1
     
-    def __init__(self, name, subject):
-        self.name = name
-        self.subject = subject
-        Teacher.teacher_count += 1
+#     def __init__(self, name, subject):
+#         self.name = name
+#         self.subject = subject
+#         Teacher.teacher_count += 1
 
-    def get_details(self):
-        return "{} ({})".format(self.name, self.subject)
+#     def get_details(self):
+#         return "{} ({})".format(self.name, self.subject)
 
-class Department:
-    def __init__(self, dept_name, head_teacher):
-        self.dept_name = dept_name
-        self.head_teacher = head_teacher
-        self.teachers = []
-        self.students = []
+# class Department:
+#     def __init__(self, dept_name, head_teacher):
+#         self.dept_name = dept_name
+#         self.head_teacher = head_teacher
+#         self.teachers = []
+#         self.students = []
 
-    def add_teacher(self, teachers):
-        self.teachers.append(teachers)
+#     def add_teacher(self, teachers):
+#         self.teachers.append(teachers)
 
-    def add_student(self, students):
-        self.students.append(students)
+#     def add_student(self, students):
+#         self.students.append(students)
 
-    def display_department(self):
-        print("Department:", self.dept_name)
-        print("Head Teacher:", self.head_teacher.get_details())
-        print("Teachers:")
-        for teacher in self.teachers:
-            print(" -", teacher.get_details())
+#     def display_department(self):
+#         print("Department:", self.dept_name)
+#         print("Head Teacher:", self.head_teacher.get_details())
+#         print("Teachers:")
+#         for teacher in self.teachers:
+#             print(" -", teacher.get_details())
 
-        print("Students:")
-        for student in self.students:
-            print(" -", student.display_info())
+#         print("Students:")
+#         for student in self.students:
+#             print(" -", student.display_info())
 
         
 
-uni = University("University of Karachi")
+# uni = University("University of Karachi")
 
-teacher1 = Teacher("Prof. Ali", "Mathematics")
-teacher2 = Teacher("Prof. Ahmed", "Programming")
+# teacher1 = Teacher("Prof. Ali", "Mathematics")
+# teacher2 = Teacher("Prof. Ahmed", "Programming")
 
-dept = Department("Computer Science", teacher1)
+# dept = Department("Computer Science", teacher1)
 
-student1 = Student("Hussain", 101, 85)
-student2 = Student("Umer", 102, 90)
+# student1 = Student("Hussain", 101, 85)
+# student2 = Student("Umer", 102, 90)
 
-dept.add_teacher(teacher2)
+# dept.add_teacher(teacher2)
 
-dept.add_student(student1)
-dept.add_student(student2)
+# dept.add_student(student1)
+# dept.add_student(student2)
 
-uni.add_department(dept)
+# uni.add_department(dept)
 
-uni.display_university()
+# uni.display_university()
