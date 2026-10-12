@@ -1,0 +1,6 @@
+model,precision@10,recall@10,hit_rate@10,coverage,users_evaluated
+random,0.0013,0.0002,0.0133,0.2642,300
+popularity,0.0283,0.0196,0.2267,0.0024,300
+content_based,0.0063,0.0032,0.0567,0.1179,300
+item_cf,0.0067,0.0089,0.0567,0.1781,300
+hybrid,0.045,0.0399,0.2867,0.1022,300
