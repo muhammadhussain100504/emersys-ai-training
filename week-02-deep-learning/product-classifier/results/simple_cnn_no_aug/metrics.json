@@ -1,0 +1,13 @@
+{
+  "run_name": "simple_cnn_no_aug",
+  "test_loss": 0.20367172964811325,
+  "test_acc": 0.9294,
+  "test_macro_f1": 0.9290162522713097,
+  "val_loss": 0.18299478288491566,
+  "val_acc": 0.9351111111111111,
+  "train_acc_at_best_epoch": 0.9475882352941176,
+  "best_epoch": 8,
+  "epochs_run": 8,
+  "n_test": 10000,
+  "parameters": 288170
+}

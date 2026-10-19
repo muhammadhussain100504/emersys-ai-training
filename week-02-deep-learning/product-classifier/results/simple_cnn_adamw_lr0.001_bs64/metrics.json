@@ -1,0 +1,13 @@
+{
+  "run_name": "simple_cnn_adamw_lr0.001_bs64",
+  "test_loss": 0.1926675815820694,
+  "test_acc": 0.9312,
+  "test_macro_f1": 0.9310749222310811,
+  "val_loss": 0.1723224609957801,
+  "val_acc": 0.9382222222222222,
+  "train_acc_at_best_epoch": 0.929078431372549,
+  "best_epoch": 20,
+  "epochs_run": 20,
+  "n_test": 10000,
+  "parameters": 288170
+}

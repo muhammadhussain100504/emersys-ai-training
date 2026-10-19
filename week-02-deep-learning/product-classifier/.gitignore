@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+runs/
+# resume-only checkpoints are large and not needed; best.pt IS kept
+checkpoints/*/last.pt
