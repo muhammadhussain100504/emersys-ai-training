@@ -1,0 +1,42 @@
+# CCTV analytics configuration.
+# All coordinates are NORMALIZED (0-1): x = fraction of frame width, y = fraction of frame height.
+# That makes the same config work for any video resolution.
+# Use `python scripts/select_roi.py --source your_video.mp4` to click the points and print YAML.
+
+model:
+  weights: yolo11s.pt        # yolo11n (fastest) / yolo11s / yolo11m (more accurate)
+  tracker: bytetrack.yaml    # or botsort.yaml (slower, optional re-ID)
+  conf: 0.35                 # detection confidence threshold
+  iou: 0.5                   # NMS IoU threshold
+  imgsz: 960
+  device: null               # null = auto | cpu | "0" for first GPU
+  classes: [0, 2, 3, 5, 7]   # COCO: 0 person, 2 car, 3 motorcycle, 5 bus, 7 truck
+
+analytics:
+  lost_track_frames: 60      # forget a track after this many frames unseen
+  trail_length: 30           # length of the motion trail drawn behind objects
+  lines:
+    - name: entrance
+      p1: [0.122, 0.708]
+      p2: [0.816, 0.701]       # end of the line  ("IN" arrow is drawn on the video)
+      # classes: [0]        # UNCOMMENT to count only some classes (0 person, 2 car, 3 motorcycle, 5 bus, 7 truck).
+      #                      # Omit = count everything in model.classes. A wrong filter = counts stay 0!
+      invert: false          # true swaps IN and OUT
+      deadband_px: 3.0       # ignore jitter this close to the line
+  # zones:
+  #   - name: restricted_area
+  #     restricted: true       # entering raises an "intrusion" alert
+  #     loiter_seconds: 10     # alert if someone stays longer than this (null = off)
+  #     classes: [0]
+  #     polygon:
+  #       - [0.60, 0.20]
+  #       - [0.95, 0.20]
+  #       - [0.95, 0.55]
+  #       - [0.60, 0.55]
+
+output:
+  dir: outputs/run
+  save_video: true           # annotated.mp4
+  show: false                # live window
+  heatmap: true              # heatmap.png of where objects spent time
+  snapshot_on_alert: true    # save a frame in outputs/run/alerts/ for every alert
