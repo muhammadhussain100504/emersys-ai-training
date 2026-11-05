@@ -1,0 +1,10 @@
+week-04-custom-model-development/runs/
+week-04-custom-model-development/data/yolo_cls/
+week-04-custom-model-development/data/yolo/
+week-04-custom-model-development/reports/errors/
+data/raw/
+data/yolo/
+data/yolo_cls/
+runs/
+reports/errors/
+data/
