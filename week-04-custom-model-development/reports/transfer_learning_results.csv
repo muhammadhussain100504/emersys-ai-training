@@ -1,0 +1,5 @@
+mode,val_acc,test_acc,minutes,weights,note
+scratch,0.9489,0.9272,8.0,/content/project/runs/classify/runs/tl_scratch-2/weights/best.pt,existing run (not retrained)
+frozen,0.9649,0.9499,7.7,/content/project/runs/tl_frozen/weights/best.pt,"backbone frozen (layers 0-8), only head trains"
+finetune,0.9747,0.9731,8.0,/content/project/runs/tl_finetune/weights/best.pt,"pretrained, all layers train"
+staged,0.9659,0.9654,8.0,/content/project/runs/tl_staged_s2/weights/best.pt,3 ep frozen (lr 0.001667) then 7 ep unfrozen (lr 0.0005)

@@ -1,0 +1,17 @@
+spot,n,errors,accuracy,true_class,share_of_all_errors
+B5,121,33,0.7273,busy/free,0.623
+B33,121,7,0.9421,busy/free,0.132
+B21,121,5,0.9587,busy/free,0.094
+A1,121,3,0.9752,busy/free,0.057
+B11,121,2,0.9835,busy/free,0.038
+B43,121,2,0.9835,busy/free,0.038
+A13,121,1,0.9917,busy/free,0.019
+A19,121,0,1.0,busy/free,0.0
+A26,121,0,1.0,free,0.0
+A37,121,0,1.0,busy/free,0.0
+A38,121,0,1.0,busy/free,0.0
+A50,121,0,1.0,busy/free,0.0
+A6,121,0,1.0,busy/free,0.0
+B22,121,0,1.0,busy/free,0.0
+B46,121,0,1.0,busy/free,0.0
+B48,121,0,1.0,busy/free,0.0

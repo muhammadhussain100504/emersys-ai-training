@@ -1,0 +1,11 @@
+{
+    "valid_image_files": 12584,
+    "invalid_image_count": 0,
+    "duplicate_image_count": 0,
+    "unique_class_counts": {
+        "busy": 8402,
+        "free": 4182
+    },
+    "invalid_images": [],
+    "duplicate_images": []
+}

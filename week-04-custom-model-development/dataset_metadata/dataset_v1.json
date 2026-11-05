@@ -1,0 +1,18 @@
+{
+  "dataset_name": "CNRPark-Patches",
+  "dataset_version": "1.0.0",
+  "task": "parking_space_occupancy_classification",
+  "classes": {
+    "0": "free",
+    "1": "busy"
+  },
+  "source": "https://cnrpark.it/",
+  "split_strategy": "grouped_by_camera_and_slot",
+  "random_state": 42,
+  "cleanup": {
+    "invalid_images_reviewed": true,
+    "exact_duplicates_checked": true,
+    "labels_visually_reviewed": false
+  },
+  "notes": "Initial dataset preparation version"
+}
